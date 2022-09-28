@@ -9,9 +9,9 @@
 - Les utilisateurs pourront rechercher et filtrer les motos selon des attributs. Par exemple, la marque ou le modèle.
 - Les utilisateurs pourront mettre leurs motos en vente.
 - Les utilisateurs pourront obtenir les informations de contact des vendeurs pour l’achat d’une moto.
+- Enregistrer une annonce dans une liste de favoris.
 
 ## Objectifs secondaires
-- Enregistrer une annonce dans une liste de favoris.
 - Messagerie entre les utilisateurs.
 - Répertorier les annonces d'autres sites.
 

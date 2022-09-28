@@ -1,1 +1,4 @@
-Welcome to the motarc wiki!
+Étudiants participant à ce travail :
+* Aubert Nicolas
+* Michel Jeanne
+* Saric Jasmin

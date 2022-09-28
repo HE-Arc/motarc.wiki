@@ -2,10 +2,10 @@
 
 ## Analyse
 
-* [Cahier des charges](Cahier des charges)
+* [Cahier des charges](Cahier_des_charges)
 
 ## Conception
 
 * [Maquettes](Maquettes)
-* [Schéma des routes](Schema des routes)
-* [Schéma de base de données](Schéma de base de données)
+* [Schéma des routes](Schema_des_routes)
+* [Schéma de base de données](Schema_base_de_données)

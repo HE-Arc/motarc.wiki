@@ -1,0 +1,1 @@
+![DatabaseDiagram](https://github.com/HE-Arc/motarc/blob/main/doc/diagrams/database_diagram.png)

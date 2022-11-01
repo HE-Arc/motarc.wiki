@@ -6,6 +6,7 @@
 # Structure de ce Wiki
 
 ## Analyse
+* [Rendu intermédiaire](Rendu_intermediaire)
 
 * [Cahier des charges](Cahier_des_charges)
 

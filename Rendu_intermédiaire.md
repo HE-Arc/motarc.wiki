@@ -1,5 +1,5 @@
 # Modèle implémenté pour le rendu
-La branche la plus à jour est la branche dev.
+La branche la plus à jour est la branche main.
 Le modèle implémenté est le modèle User. On accède à la page avec l'url **/users**.
 Le controlleur correspondant est UserController.
 Il faut s'authentifier pour accéder au groupe de routes.

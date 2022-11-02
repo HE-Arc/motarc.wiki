@@ -1,1 +1,2 @@
-![database_diagram](https://user-images.githubusercontent.com/31961090/199486500-68a2f551-6a06-4305-b84f-7c5ae954dcbb.png)
+
+![schema_routes](https://user-images.githubusercontent.com/31961090/199487120-cd998f6c-c695-4497-8b5d-47bf5e91817e.png)

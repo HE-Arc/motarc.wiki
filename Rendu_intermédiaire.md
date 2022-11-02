@@ -2,6 +2,7 @@
 La branche la plus à jour est la branche dev.
 Le modèle implémenté est le modèle User. On accède à la page avec l'url **/users**.
 Le controlleur correspondant est UserController.
+Il faut s'authentifier pour accéder au groupe de routes.
 
 # Données du Seeder
 Les données de la base de données sont dans les fichiers Seeders.
@@ -36,13 +37,13 @@ password : jeanne12
 ## Vues
 
 **Favourites**
-- index
+- index : authentification requise
 
 **Auth**
 - login
 
 **Ads**
-- create
-- edit
+- create : authentification requise
+- edit : authentification requise
 - index
 - show
